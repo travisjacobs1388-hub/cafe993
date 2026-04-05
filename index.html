@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cafe 993 | Breakfast & Coffee</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --primary: #1f1f1f;
+  --accent: #c8a27a;
+  --light: #f8f8f8;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  color: var(--primary);
+  background: white;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  width: 100%;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #eee;
+}
+
+nav h1 {
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+nav a {
+  text-decoration: none;
+  margin-left: 25px;
+  color: #333;
+  font-size: 14px;
+}
+
+/* HERO */
+.hero {
+  height: 95vh;
+  display: flex;
+  align-items: center;
+  padding: 0 8%;
+  background:
+    linear-gradient(to right, rgba(255,255,255,0.9), rgba(255,255,255,0.2)),
+    url('https://images.unsplash.com/photo-1550583724-b2692b85b150'); /* pancakes */
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero h2 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #555;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 26px;
+  border-radius: 30px;
+  background: var(--accent);
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* SECTION */
+.section {
+  padding: 90px 8%;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.split img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* MENU LIST */
+.menu-list {
+  line-height: 2;
+  font-size: 16px;
+}
+
+/* REVIEWS */
+.reviews {
+  background: var(--light);
+  text-align: center;
+}
+
+blockquote {
+  max-width: 500px;
+  margin: 20px auto;
+  font-style: italic;
+  color: #555;
+}
+
+/* CONTACT */
+.contact {
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  padding: 30px;
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+  border-top: 1px solid #eee;
+}
+
+/* MOBILE */
+@media(max-width: 800px){
+  .split {
+    grid-template-columns: 1fr;
+  }
+  .hero h2 {
+    font-size: 36px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>Cafe 993</h1>
+  <div>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#visit">Visit</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>Simple. Fresh. Done Right.</h2>
+    <p>Fluffy pancakes, hot coffee, and homestyle breakfast served fast and friendly.</p>
+    <a href="#visit" class="btn">Visit Us</a>
+  </div>
+</section>
+
+<section id="about" class="section split">
+  <div>
+    <h2>Local. Family-Owned.</h2>
+    <p>
+      Cafe 993 is a neighborhood breakfast spot built on quality, consistency,
+      and genuine service. Every dish is made fresh, just like home.
+    </p>
+  </div>
+  <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93"> <!-- coffee -->
+</section>
+
+<section id="menu" class="section">
+  <h2>What We’re Known For</h2>
+  <div class="menu-list">
+    🥞 Buttermilk Pancakes<br>
+    ☕ Fresh Brewed Coffee<br>
+    🍳 Classic Breakfast Plates<br>
+    🐟 Friday Fish Fry
+  </div>
+</section>
+
+<section class="section reviews">
+  <h2>4.8 ★ Customer Rating</h2>
+  <blockquote>
+    "Great food, friendly service, and fast every time."
+  </blockquote>
+  <blockquote>
+    "Feels like home. Best breakfast spot around."
+  </blockquote>
+</section>
+
+<section id="visit" class="section contact">
+  <h2>Visit Cafe 993</h2>
+  <p>100 Manor Harrison City Rd, Manor, PA</p>
+  <p>(412) 235-8804</p>
+  <p>Open Daily • Closes at 2 PM</p>
+</section>
+
+<footer>
+  © 2026 Cafe 993
+</footer>
+
+</body>
+</html>
